@@ -1,39 +1,136 @@
-<!--
-This README describes the package. If you publish this package to pub.dev,
-this README's contents appear on the landing page for your package.
+<p align="center">
+<img src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/logo.png" width="250px">
+</p>
 
-For information about how to write a good package README, see the guide for
-[writing package pages](https://dart.dev/tools/pub/writing-package-pages).
+<br>
 
-For general information about developing packages, see the Dart guide for
-[creating packages](https://dart.dev/guides/libraries/create-packages)
-and the Flutter guide for
-[developing packages and plugins](https://flutter.dev/to/develop-packages).
--->
+<div align="center">
 
-TODO: Put a short description of the package here that helps potential users
-know whether this package might be useful for them.
+# 🚀 Play Store Policy Safe Fork
 
-## Features
+<table>
+<tr>
+<td align="center">
 
-TODO: List what your package can do. Maybe include images, gifs, or videos.
+### ❌ Removed
+# `open_filex`
 
-## Getting started
+</td>
 
-TODO: List prerequisites and provide or point to information on how to
-start using the package.
+<td align="center">
 
-## Usage
+### ✅ Replaced With
+# `open_file`
 
-TODO: Include short and useful examples for package users. Add longer examples
-to `/example` folder.
+</td>
+</tr>
+</table>
 
-```dart
-const like = 'sample';
-```
+<br>
 
-## Additional information
+<h3>
+Avoids unnecessary Android file access permissions and helps prevent Google Play Store policy issues during app upload.
+</h3>
 
-TODO: Tell users more about the package: where to find more information, how to
-contribute to the package, how to file issues, what response they can expect
-from the package authors, and more.
+<br>
+
+<table>
+<tr>
+<td align="center">✅ No unnecessary permission declarations</td>
+<td align="center">✅ Cleaner Play Console review</td>
+<td align="center">✅ Better Android policy compatibility</td>
+</tr>
+</table>
+
+</div>
+
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Play%20Store-Policy%20Safe-success?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/open__filex-removed-red?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/open__file-added-blue?style=for-the-badge" />
+</p>
+
+
+
+
+# Alice
+
+[![pub package](https://img.shields.io/pub/v/alice.svg)](https://pub.dartlang.org/packages/alice)
+[![pub package](https://img.shields.io/pub/v/alice_dio.svg)](https://pub.dartlang.org/packages/alice_dio)
+[![pub package](https://img.shields.io/pub/v/alice_chopper.svg)](https://pub.dartlang.org/packages/alice_chopper)
+[![pub package](https://img.shields.io/pub/v/alice_http.svg)](https://pub.dartlang.org/packages/alice_http)
+[![pub package](https://img.shields.io/pub/v/alice_http_client.svg)](https://pub.dartlang.org/packages/alice_http_client)
+[![pub package](https://img.shields.io/badge/platform-flutter-blue.svg)](https://github.com/jhomlala/alice)
+[![melos](https://img.shields.io/badge/maintained%20with-melos-f700ff.svg?style=flat-square)](https://github.com/invertase/melos)
+
+Alice is an HTTP Inspector tool for Flutter which helps debugging http requests. It catches and stores http requests and responses, which can be viewed via simple UI. It is inspired from [Chuck](https://github.com/jgilfelt/chuck) and [Chucker](https://github.com/ChuckerTeam/chucker).
+
+<table>
+  <tr>
+    <td>
+        <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/1.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/2.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/3.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/4.png">
+    </td>
+     <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/5.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/6.png">
+    </td>
+  </tr>
+  <tr>
+    <td>
+    <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/7.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/8.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/9.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/10.png">
+    </td>
+    <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/11.png">
+    </td>
+     <td>
+       <img width="250px" src="https://raw.githubusercontent.com/jhomlala/alice/master/packages/alice/media/12.png">
+    </td>
+  </tr>
+
+</table>
+
+**Supported Dart http client plugins:**
+
+- Dio
+- HttpClient from dart:io package
+- Http from http/http package
+- Chopper
+- Generic HTTP client
+
+**Features:**  
+✔️ Detailed logs for each HTTP calls (HTTP Request, HTTP Response)  
+✔️ Inspector UI for viewing HTTP calls  
+✔️ Save HTTP calls to file  
+✔️ Statistics  
+✔️ Notification on HTTP call  
+✔️ Support for top used HTTP clients in Dart  
+✔️ Error handling  
+✔️ Shake to open inspector  
+✔️ HTTP calls search  
+✔️ Flutter/Android logs
+✔️ ObjectBox storage
+
+
+## Documentation
+You can find documentation [here.](https://jhomlala.github.io/alice/)
