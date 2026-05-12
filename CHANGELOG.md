@@ -1,3 +1,4 @@
-## 0.0.1
+# 1.0.0
 
-* TODO: Describe initial release.
+* [BREAKING_CHANGE] Set minimal supported Flutter version 3.41 and Dart 3.8
+* Updated dependencies.

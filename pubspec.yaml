@@ -1,6 +1,8 @@
 name: alice_with_open_file
 description: Alice interceptor with open_file support instead of open_filex.
 version: 1.0.0
+homepage: https://github.com/rinkurinku50/alice_with_open_file
+repository: https://github.com/rinkurinku50/alice_with_open_file
 
 environment:
   sdk: ">=3.7.0 <4.0.0"

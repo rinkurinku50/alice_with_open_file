@@ -26,25 +26,38 @@ class AliceSortDialog extends StatelessWidget {
             title: Text(context.i18n(AliceTranslationKey.sortDialogTitle)),
             content: Wrap(
               children: [
-                for (final AliceCallsListSortOption sortOption
-                    in AliceCallsListSortOption.values)
-                  RadioListTile<AliceCallsListSortOption>(
-                    title: Text(_getName(context: context, option: sortOption)),
-                    value: sortOption,
-                    groupValue: currentSortOption,
-                    onChanged: (AliceCallsListSortOption? value) {
-                      if (value != null) {
-                        setState(() {
-                          currentSortOption = value;
-                        });
-                      }
-                    },
+                RadioGroup<AliceCallsListSortOption>(
+                  groupValue: currentSortOption,
+                  onChanged: (AliceCallsListSortOption? value) {
+                    if (value != null) {
+                      setState(() {
+                        currentSortOption = value;
+                      });
+                    }
+                  },
+                  child: Column(
+                    children: [
+                      for (final AliceCallsListSortOption sortOption
+                      in AliceCallsListSortOption.values)
+                        RadioListTile<AliceCallsListSortOption>(
+                          title: Text(
+                            _getName(
+                              context: context,
+                              option: sortOption,
+                            ),
+                          ),
+                          value: sortOption,
+                        ),
+                    ],
                   ),
+                ),
                 Row(
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-                      context.i18n(AliceTranslationKey.sortDialogDescending),
+                      context.i18n(
+                        AliceTranslationKey.sortDialogDescending,
+                      ),
                     ),
                     Switch(
                       value: currentSortAscending,
@@ -54,9 +67,13 @@ class AliceSortDialog extends StatelessWidget {
                         });
                       },
                       activeTrackColor: Colors.grey,
-                      activeColor: Colors.white,
+                      activeThumbColor: Colors.white,
                     ),
-                    Text(context.i18n(AliceTranslationKey.sortDialogAscending)),
+                    Text(
+                      context.i18n(
+                        AliceTranslationKey.sortDialogAscending,
+                      ),
+                    ),
                   ],
                 ),
               ],
